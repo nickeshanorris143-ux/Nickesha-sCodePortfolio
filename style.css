@@ -1,0 +1,83 @@
+
+/* GENERAL PAGE STYLING */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #FF2020;
+    color: #111111;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* PORTFOLIO HEADER */
+
+header {
+    background-color: #111111;
+    color: #FFFF00;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+header h1 {
+    font-size: 55px;
+    font-weight: 900;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+    letter-spacing: 2px;
+}
+
+header p {
+    color: #FFFFFF;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* INTRODUCTION */
+
+.introduction {
+    background-color: #FFFF00;
+    padding: 40px;
+    text-align: center;
+    margin: 30px;
+}
+
+.introduction h2 {
+    font-size: 35px;
+    font-weight: 900;
+    text-transform: uppercase;
+}
+
+.introduction p {
+    font-size: 18px;
+    font-weight: bold;
+    line-height: 1.6;
+}
+
+/* PROJECT SECTION */
+
+.projects {
+    background-color: #FFFFFF;
+    margin: 30px;
+    padding: 40px;
+}
+
+.projects h2 {
+    font-size: 40px;
+    text-transform: uppercase;
+    font-weight: 900;
+}
+
+/* FOOTER */
+
+footer {
+    background-color: #111111;
+    color: #FFFF00;
+    text-align: center;
+    padding: 25px;
+    font-weight: bold;
+}
+
+
